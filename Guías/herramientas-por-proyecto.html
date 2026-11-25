@@ -58,7 +58,7 @@ code{font:12px var(--f-mono)}
 <div class="wrap">
 <header>
   <h1>Qué herramienta encaja con cada proyecto</h1>
-  <p class="sub">99 fuentes de AETERNA cruzadas con tus 16 proyectos de <code>F:\Github</code>: apps Windows en C#, Python con modelos de probabilidad (ComboLab), asistentes de voz, PWAs en JavaScript y la ingeniería inversa de REA. Estrellas y licencias comprobadas en GitHub el 14/11; actualizado el 15/11. Pulsa una herramienta para ver el detalle.</p>
+  <p class="sub">108 fuentes de AETERNA cruzadas con tus 16 proyectos de <code>F:\Github</code>: apps Windows en C#, Python con modelos de probabilidad (ComboLab), asistentes de voz, PWAs en JavaScript y la ingeniería inversa de REA. Estrellas y licencias comprobadas en GitHub el 14/11 y el 25/11; actualizado el 25/11. Pulsa una herramienta para ver el detalle.</p>
   <div class="legend">
     <span class="pill p-ok">Instalar como skill</span>
     <span class="pill p-lib">Usar dentro de un proyecto</span>
@@ -74,8 +74,8 @@ code{font:12px var(--f-mono)}
     <thead><tr><th>Proyecto</th><th>Stack</th><th>Lo que más le aportaría</th></tr></thead>
     <tbody>
       <tr><td>ComboLab (MyMatch)</td><td class="stack">Python · CustomTkinter</td><td><span class="pill p-ok">validación de modelos (skill propia)</span><span class="pill p-lib">Scrapling</span><span class="pill p-lib">MarkItDown</span></td></tr>
-      <tr><td>COMBOLAB-WEB</td><td class="stack">PWA (por decidir)</td><td><span class="pill p-ok">security-audit</span><span class="pill p-ok">webapp-testing</span><span class="pill p-ok">Impeccable</span><span class="pill p-opt">React Doctor si es React</span></td></tr>
-      <tr><td>AETERNA-PRO</td><td class="stack">JavaScript · PWA pública</td><td><span class="pill p-ok">security-audit</span><span class="pill p-ok">webapp-testing</span></td></tr>
+      <tr><td>COMBOLAB-WEB</td><td class="stack">PWA (por decidir)</td><td><span class="pill p-ok">security-audit</span><span class="pill p-ok">webapp-testing</span><span class="pill p-ok">Impeccable</span><span class="pill p-opt">Modern Web Guidance</span><span class="pill p-opt">React Doctor si es React</span></td></tr>
+      <tr><td>AETERNA-PRO</td><td class="stack">JavaScript · PWA pública</td><td><span class="pill p-ok">security-audit</span><span class="pill p-ok">webapp-testing</span><span class="pill p-opt">Modern Web Guidance</span></td></tr>
       <tr><td>AURIN</td><td class="stack">C# · radar web</td><td><span class="pill p-lib">Scrapling</span><span class="pill p-opt">browser-use</span></td></tr>
       <tr><td>NORA · NORA-MARK · HOME-HUB</td><td class="stack">Python · PowerShell · voz</td><td><span class="pill p-lib">VoiceStudio</span><span class="pill p-ok">security-audit (puente Alexa)</span><span class="pill p-opt">MCP Builder</span></td></tr>
       <tr><td>REA · RESEARCH-KIT</td><td class="stack">TypeScript · CLI/MCP</td><td><span class="pill p-opt">Understand-Anything</span><span class="pill p-ok">security-audit</span></td></tr>
@@ -161,6 +161,13 @@ code{font:12px var(--f-mono)}
       <p>El «elefante» guarda el contexto y escribe la especificación; los «peces» revisan el borrador y el código sin la conversación previa, para sacar supuestos no dichos. Funciona en Claude Code y Codex. Cada revisión lanza agentes: gasta uso.</p>
       <p><b>Revisión 16/11:</b> solo skills y agentes en texto, sin hooks ni código que se ejecute. Instalado desde la copia revisada (commit 72d06f5), sin actualizaciones automáticas. Para empezar: <code>/egm:egm-review docs/…</code> sobre un plan o documento existente.</p>
       <p><b>Para:</b> revisar planes y cambios grandes de ComboLab con ojos frescos; es la idea del AUDITOR COMBOLAB, pero automática y dentro del mismo chat.</p></div></details>
+    <details><summary><b>Modern Web Guidance</b><span class="pill p-opt">Al empezar COMBOLAB-WEB</span><span class="one">Google: evita que la IA escriba HTML, CSS y JS anticuados.</span></summary>
+      <div class="det"><span class="meta">GoogleChrome/modern-web-guidance · 26 k★ · Apache-2.0 · fuente del 16/11</span>
+      <p>Guía de buenas prácticas web actuales (APIs nuevas del navegador, accesibilidad, rendimiento) que el agente consulta al programar frontend. Revisarla antes de instalar.</p>
+      <p><b>Para:</b> COMBOLAB-WEB y AETERNA-PRO, las dos PWA. No aporta nada a los proyectos Python o C#.</p></div></details>
+    <details><summary><b>Agent Rules Books</b><span class="pill p-opt">Opcional</span><span class="one">Reglas sacadas de 14 libros de programación, en versión completa, mini o nano.</span></summary>
+      <div class="det"><span class="meta">ciembor/agent-rules-books · 3,4 k★ · MIT · fuente del 16/11</span>
+      <p>Clean Code, Refactoring, DDD y similares convertidos en reglas para el agente. Se solapa con Agent Skills (28) y ponytail; si se usa, solo la versión nano de uno o dos libros, porque cada regla se carga en todas las respuestas.</p></div></details>
     <details><summary><b>LLM Council</b><span class="pill p-opt">Opcional</span><span class="one">Cinco asesores con enfoques distintos analizan una decisión y dan veredicto.</span></summary>
       <div class="det"><span class="meta">aiwithremy/claude-skills-llm-council · 3 k★ · sin licencia · fuente del 16/11</span><p>Para decisiones difíciles, no para programar. Lanza cinco asesores: gasta bastante. Sin licencia: usar, no copiar su código.</p></div></details>
     <details><summary><b>AnyDoc</b><span class="pill p-opt">Alternativa</span><span class="one">Como MarkItDown: Excel, Word, PDF… a Markdown.</span></summary>
@@ -202,13 +209,16 @@ code{font:12px var(--f-mono)}
     <details><summary><b>Aviso de riesgo</b><span class="pill p-opt">Propuesta</span><span class="one">Aviso antes de comandos destructivos.</span></summary>
       <div class="det"><span class="meta">equivale a Blast Radius</span>
       <p>Avisa antes de <code>reset --hard</code>, <code>clean</code>, borrados masivos o <code>push --force</code> y enseña qué afectaría. La parte de barra de estado ya la hace uso-y-contexto. Los mods del vídeo no están publicados y un mod de origen desconocido corre con tus permisos: mejor hacer los nuestros.</p></div></details>
+    <details><summary><b>Auditoría antes de push</b><span class="pill p-opt">Propuesta</span><span class="one">Hook que revisa secretos y pruebas antes de cada <code>git push</code>.</span></summary>
+      <div class="det"><span class="meta">idea de la fuente de hooks del 17/11</span>
+      <p>La fuente insiste en usar hooks para lo importante: un hook se ejecuta siempre, una instrucción en CLAUDE.md puede olvidarse. Encaja con tus reglas de no subir claves ni hacer push sin permiso. Se uniría al aviso de riesgo en un solo mod.</p></div></details>
   </div>
 </section>
 
 <section>
   <h2>Descartadas y por qué</h2>
   <div class="list">
-    <details><summary><b>Ver las descartadas</b><span class="pill p-no">11 grupos</span><span class="one">MCP duplicados, proxies de terceros, mods que gastan uso…</span></summary>
+    <details><summary><b>Ver las descartadas</b><span class="pill p-no">12 grupos</span><span class="one">MCP duplicados, proxies de terceros, mods que gastan uso…</span></summary>
       <div class="det"><ul class="plain">
         <li><b>MCP de Playwright, Firecrawl y Perplexity:</b> el navegador integrado, Claude en Chrome y la búsqueda web ya lo cubren; cada MCP extra carga herramientas en todas las sesiones y dos piden clave de pago.</li>
         <li><b>Strix:</b> lanza ataques reales en Docker; security-audit cubre lo mismo con menos riesgo.</li>
@@ -221,6 +231,7 @@ code{font:12px var(--f-mono)}
         <li><b>Fuentes del 15/11:</b> Grill Me, Find Skills y Skill Creator ya los tienes; Agent Browser lo cubre el navegador integrado; Superpowers, Matt Pocock y Karpathy duplican tus skills de desarrollo; Anti-Slop y claude-thermos tienen poco uso o se solapan con code-review y security-audit; Headroom y Hallmark no aparecen en GitHub.</li>
         <li><b>Fuentes nuevas del 15/11:</b> agent-desktop (Vercel, 24 k★) duplica el control del ordenador que ya tienes; Composio conecta cientos de servicios pasando tus datos por un tercero; Ralph Loop repite la tarea en bucle y dispara el gasto; frontend-design se solapa con Impeccable y unslop; Supabase no lo usa ningún proyecto; FreeLLMAPI, Strix, claude-mem, Superpowers, Playwright MCP, Firecrawl y Context7 ya estaban evaluadas.</li>
         <li><b>Fuentes del 16/11:</b> Everything Claude Code (ECC, 304 k★, 68 agentes y 292 skills) carga demasiado y duplica lo que tienes; anti-slop y Thermos ya estaban descartadas; la orquestación con subagentes ya la hace la skill enrutador. Dos ideas gratis sin instalar nada: la «técnica del canario» (la barra de contexto de uso-y-contexto ya da esa señal) y el prompt de profundidad de Felix Rieseberg, que encaja con <code>/mejora</code>.</li>
+        <li><b>Fuentes del 16 y 17/11:</b> el prompt Caveman ya lo cubre tu regla «directo y sin relleno»; code-review-graph (33 k★) duplica Codebase Memory; ECC, Superpowers, claude-mem, Humanizer, Firecrawl, Playwright MCP y karpathy-skills ya estaban evaluadas; gstack, repomix y oh-my-claudecode duplican tus skills o el enrutador; los mods agent-flow (30★) y cctop hacen lo que ya dan uso-y-contexto y la barra lateral, y un mod de otro corre con tus permisos; las 15 combinaciones (Obsidian, Figma, GitHub, MCP) no aportan nada a tus proyectos ahora. Consejo útil sin instalar nada: no subir PDF enteros, pasarlos antes por MarkItDown o el enrutador.</li>
         <li><b>/watch (vídeos de YouTube):</b> necesita una clave de Gemini; AETERNA ya transcribe vídeos.</li>
       </ul></div></details>
   </div>

@@ -1,6 +1,6 @@
 # AETERNA TRANSCRIPTS
 
-Biblioteca de vídeos transcritos con [AETERNA](https://gusl1ght.github.io/AETERNA-PRO/), organizada por temas: 107 vídeos.
+Biblioteca de vídeos transcritos con [AETERNA](https://gusl1ght.github.io/AETERNA-PRO/), organizada por temas: 108 vídeos.
 
 Cada tema es una carpeta. Dentro hay un **Índice** y un archivo por vídeo, con nombre «fecha · título». Cada archivo tiene:
 
