@@ -1,10 +1,16 @@
 {
   "id": "20261127-095304-0lipz6",
   "url": "https://vm.tiktok.com/ZN8HRVaRe/",
-  "status": "pendiente",
+  "status": "hecho",
   "createdAt": "2026-11-27T08:54:32.010Z",
-  "updatedAt": "2026-11-27T08:54:32.010Z",
-  "attempts": 0,
+  "updatedAt": "2026-11-27T08:55:31.282Z",
+  "attempts": 1,
   "error": null,
-  "result": null
+  "result": {
+    "path": "Skills y Claude Code/2026-11-27 · Claude Code Mode Optimiza tus tokens y contexto en programación con IA.md",
+    "url": "https://github.com/GUSL1GHT/AETERNA-TRANSCRIPTS/blob/main/Skills%20y%20Claude%20Code/2026-11-27%20%C2%B7%20Claude%20Code%20Mode%20Optimiza%20tus%20tokens%20y%20contexto%20en%20programaci%C3%B3n%20con%20IA.md",
+    "title": "Claude Code Mode Optimiza tus tokens y contexto en programación con IA",
+    "topic": "Skills y Claude Code",
+    "review": false
+  }
 }
