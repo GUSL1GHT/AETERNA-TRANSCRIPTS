@@ -1,10 +1,16 @@
 {
   "id": "20261127-100529-31iqpf",
   "url": "https://vm.tiktok.com/ZN8HRBDpu/",
-  "status": "pendiente",
+  "status": "hecho",
   "createdAt": "2026-11-27T09:05:29.856Z",
-  "updatedAt": "2026-11-27T09:05:29.856Z",
-  "attempts": 0,
+  "updatedAt": "2026-11-27T09:06:11.748Z",
+  "attempts": 1,
   "error": null,
-  "result": null
+  "result": {
+    "path": "Skills y Claude Code/2026-11-27 · Claude Apps Transforma tus chats de IA en aplicaciones de escritorio.md",
+    "url": "https://github.com/GUSL1GHT/AETERNA-TRANSCRIPTS/blob/main/Skills%20y%20Claude%20Code/2026-11-27%20%C2%B7%20Claude%20Apps%20Transforma%20tus%20chats%20de%20IA%20en%20aplicaciones%20de%20escritorio.md",
+    "title": "Claude Apps Transforma tus chats de IA en aplicaciones de escritorio",
+    "topic": "Skills y Claude Code",
+    "review": false
+  }
 }
