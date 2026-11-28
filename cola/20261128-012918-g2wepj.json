@@ -1,10 +1,16 @@
 {
   "id": "20261128-012918-g2wepj",
   "url": "https://www.youtube.com/watch?v=jLe2NujMjnU",
-  "status": "pendiente",
+  "status": "hecho",
   "createdAt": "2026-11-28T00:29:14.502Z",
-  "updatedAt": "2026-11-28T00:29:14.502Z",
-  "attempts": 0,
+  "updatedAt": "2026-11-28T00:30:46.214Z",
+  "attempts": 1,
   "error": null,
-  "result": null
+  "result": {
+    "path": "Asistentes tipo Jarvis/2026-11-28 · Instala tu propio Jarvis con Claude Code paso a paso.md",
+    "url": "https://github.com/GUSL1GHT/AETERNA-TRANSCRIPTS/blob/main/Asistentes%20tipo%20Jarvis/2026-11-28%20%C2%B7%20Instala%20tu%20propio%20Jarvis%20con%20Claude%20Code%20paso%20a%20paso.md",
+    "title": "Instala tu propio Jarvis con Claude Code paso a paso",
+    "topic": "Asistentes tipo Jarvis",
+    "review": false
+  }
 }
