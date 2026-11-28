@@ -2,10 +2,11 @@
 
 Construir un asistente personal con IA: memoria, herramientas, rutinas, voz, servidor 24/7 y versiones concretas (Jarvis 3.1/4.0 con Gemini y Python, EVIE, Jarvis con Claude Code + Obsidian + ElevenLabs).
 
-7 vídeos, del más reciente al más antiguo.
+8 vídeos, del más reciente al más antiguo.
 
 | Fecha | Vídeo | Plataforma |
 | --- | --- | --- |
+| 28/11/2026 | [Instala tu propio Jarvis con Claude Code y agentes](2026-11-28%20%C2%B7%20Instala%20tu%20propio%20Jarvis%20con%20Claude%20Code%20y%20agentes.md) | YouTube |
 | 12/11/2026 | [Crea tu propio Jarvis con Claude sin programar en 48 horas](2026-11-12%20%C2%B7%20Crea%20tu%20propio%20Jarvis%20con%20Claude%20sin%20programar%20en%2048%20horas.md) | TikTok |
 | 24/10/2026 | [Jarvis 4.0: asistente personal con Gemini (Mark LIV)](2026-10-24%20%C2%B7%20Jarvis%204.0%20asistente%20personal%20con%20Gemini%20%28Mark%20LIV%29.md) | YouTube |
 | 24/10/2026 | [EVIE: asistente virtual tipo Jarvis (vídeo en portugués)](2026-10-24%20%C2%B7%20EVIE%20asistente%20virtual%20tipo%20Jarvis%20%28v%C3%ADdeo%20en%20portugu%C3%A9s%29.md) | YouTube |
