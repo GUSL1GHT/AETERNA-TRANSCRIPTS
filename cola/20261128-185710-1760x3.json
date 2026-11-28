@@ -1,10 +1,16 @@
 {
   "id": "20261128-185710-1760x3",
   "url": "https://vm.tiktok.com/ZN8HCN291/",
-  "status": "pendiente",
+  "status": "hecho",
   "createdAt": "2026-11-28T17:59:15.845Z",
-  "updatedAt": "2026-11-28T17:59:15.845Z",
-  "attempts": 0,
+  "updatedAt": "2026-11-28T18:00:01.191Z",
+  "attempts": 1,
   "error": null,
-  "result": null
+  "result": {
+    "path": "Skills y Claude Code/2026-11-28 · Crea alternativas a apps de pago con Claude Code y Replica Skill.md",
+    "url": "https://github.com/GUSL1GHT/AETERNA-TRANSCRIPTS/blob/main/Skills%20y%20Claude%20Code/2026-11-28%20%C2%B7%20Crea%20alternativas%20a%20apps%20de%20pago%20con%20Claude%20Code%20y%20Replica%20Skill.md",
+    "title": "Crea alternativas a apps de pago con Claude Code y Replica Skill",
+    "topic": "Skills y Claude Code",
+    "review": false
+  }
 }
