@@ -1,10 +1,16 @@
 {
   "id": "20261128-013808-31ppux",
   "url": "https://www.youtube.com/watch?v=m8MEDkU41Y8",
-  "status": "pendiente",
+  "status": "hecho",
   "createdAt": "2026-11-28T00:38:05.268Z",
-  "updatedAt": "2026-11-28T00:38:05.268Z",
-  "attempts": 0,
+  "updatedAt": "2026-11-28T00:42:26.775Z",
+  "attempts": 1,
   "error": null,
-  "result": null
+  "result": {
+    "path": "Asistentes tipo Jarvis/2026-11-28 · Configura tu propio asistente Jarvis conectando Obsidian y Hermes.md",
+    "url": "https://github.com/GUSL1GHT/AETERNA-TRANSCRIPTS/blob/main/Asistentes%20tipo%20Jarvis/2026-11-28%20%C2%B7%20Configura%20tu%20propio%20asistente%20Jarvis%20conectando%20Obsidian%20y%20Hermes.md",
+    "title": "Configura tu propio asistente Jarvis conectando Obsidian y Hermes",
+    "topic": "Asistentes tipo Jarvis",
+    "review": false
+  }
 }

@@ -2,10 +2,11 @@
 
 Construir un asistente personal con IA: memoria, herramientas, rutinas, voz, servidor 24/7 y versiones concretas (Jarvis 3.1/4.0 con Gemini y Python, EVIE, Jarvis con Claude Code + Obsidian + ElevenLabs).
 
-11 vídeos, del más reciente al más antiguo.
+12 vídeos, del más reciente al más antiguo.
 
 | Fecha | Vídeo | Plataforma |
 | --- | --- | --- |
+| 28/11/2026 | [Configura tu propio asistente Jarvis conectando Obsidian y Hermes](2026-11-28%20%C2%B7%20Configura%20tu%20propio%20asistente%20Jarvis%20conectando%20Obsidian%20y%20Hermes.md) | YouTube |
 | 28/11/2026 | [Instala OpenJarvis tu asistente IA local y privado en Windows](2026-11-28%20%C2%B7%20Instala%20OpenJarvis%20tu%20asistente%20IA%20local%20y%20privado%20en%20Windows.md) | YouTube |
 | 28/11/2026 | [Instala tu propio Jarvis con Claude Code paso a paso](2026-11-28%20%C2%B7%20Instala%20tu%20propio%20Jarvis%20con%20Claude%20Code%20paso%20a%20paso%20%282%29.md) | YouTube |
 | 28/11/2026 | [Instala tu propio Jarvis con Claude Code paso a paso](2026-11-28%20%C2%B7%20Instala%20tu%20propio%20Jarvis%20con%20Claude%20Code%20paso%20a%20paso.md) | YouTube |
