@@ -1,10 +1,16 @@
 {
   "id": "20261128-013959-0yuvcy",
   "url": "https://www.youtube.com/watch?v=VOmHhN6hBoQ",
-  "status": "pendiente",
+  "status": "hecho",
   "createdAt": "2026-11-28T00:39:55.233Z",
-  "updatedAt": "2026-11-28T00:39:55.233Z",
-  "attempts": 0,
+  "updatedAt": "2026-11-28T00:44:40.842Z",
+  "attempts": 1,
   "error": null,
-  "result": null
+  "result": {
+    "path": "Asistentes tipo Jarvis/2026-11-28 · Instala y usa Jarvis tu asistente de IA para controlar tu ordenador.md",
+    "url": "https://github.com/GUSL1GHT/AETERNA-TRANSCRIPTS/blob/main/Asistentes%20tipo%20Jarvis/2026-11-28%20%C2%B7%20Instala%20y%20usa%20Jarvis%20tu%20asistente%20de%20IA%20para%20controlar%20tu%20ordenador.md",
+    "title": "Instala y usa Jarvis tu asistente de IA para controlar tu ordenador",
+    "topic": "Asistentes tipo Jarvis",
+    "review": false
+  }
 }
