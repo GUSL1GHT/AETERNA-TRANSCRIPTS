@@ -1,10 +1,16 @@
 {
   "id": "20261129-210838-0sgg94",
   "url": "https://vm.tiktok.com/ZN8H7dW17/",
-  "status": "pendiente",
+  "status": "hecho",
   "createdAt": "2026-11-29T20:09:07.498Z",
-  "updatedAt": "2026-11-29T20:09:07.498Z",
-  "attempts": 0,
+  "updatedAt": "2026-11-29T20:10:17.728Z",
+  "attempts": 1,
   "error": null,
-  "result": null
+  "result": {
+    "path": "Skills y Claude Code/2026-11-29 · Cinco conectores avanzados para Claude que potencian sus capacidades.md",
+    "url": "https://github.com/GUSL1GHT/AETERNA-TRANSCRIPTS/blob/main/Skills%20y%20Claude%20Code/2026-11-29%20%C2%B7%20Cinco%20conectores%20avanzados%20para%20Claude%20que%20potencian%20sus%20capacidades.md",
+    "title": "Cinco conectores avanzados para Claude que potencian sus capacidades",
+    "topic": "Skills y Claude Code",
+    "review": false
+  }
 }
