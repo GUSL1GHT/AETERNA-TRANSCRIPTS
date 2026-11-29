@@ -1,10 +1,16 @@
 {
   "id": "20261129-102634-l50x3v",
   "url": "https://vm.tiktok.com/ZN8HboD2m/",
-  "status": "pendiente",
+  "status": "hecho",
   "createdAt": "2026-11-29T09:33:41.392Z",
-  "updatedAt": "2026-11-29T09:33:41.392Z",
-  "attempts": 0,
+  "updatedAt": "2026-11-29T09:34:08.715Z",
+  "attempts": 1,
   "error": null,
-  "result": null
+  "result": {
+    "path": "Memoria, contexto y prompts/2026-11-29 · Claude te miente cómo obligarlo a decirte la verdad.md",
+    "url": "https://github.com/GUSL1GHT/AETERNA-TRANSCRIPTS/blob/main/Memoria%2C%20contexto%20y%20prompts/2026-11-29%20%C2%B7%20Claude%20te%20miente%20c%C3%B3mo%20obligarlo%20a%20decirte%20la%20verdad.md",
+    "title": "Claude te miente cómo obligarlo a decirte la verdad",
+    "topic": "Memoria, contexto y prompts",
+    "review": false
+  }
 }
