@@ -1,10 +1,16 @@
 {
   "id": "20261129-011431-lysqha",
   "url": "https://vm.tiktok.com/ZN8HVaeug/",
-  "status": "pendiente",
+  "status": "hecho",
   "createdAt": "2026-11-29T00:14:31.009Z",
-  "updatedAt": "2026-11-29T00:14:31.009Z",
-  "attempts": 0,
+  "updatedAt": "2026-11-29T00:15:34.514Z",
+  "attempts": 1,
   "error": null,
-  "result": null
+  "result": {
+    "path": "Skills y Claude Code/2026-11-29 · Claude convierte tutoriales de YouTube en skills para Claude Code.md",
+    "url": "https://github.com/GUSL1GHT/AETERNA-TRANSCRIPTS/blob/main/Skills%20y%20Claude%20Code/2026-11-29%20%C2%B7%20Claude%20convierte%20tutoriales%20de%20YouTube%20en%20skills%20para%20Claude%20Code.md",
+    "title": "Claude convierte tutoriales de YouTube en skills para Claude Code",
+    "topic": "Skills y Claude Code",
+    "review": false
+  }
 }
