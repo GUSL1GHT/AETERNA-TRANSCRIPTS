@@ -1,10 +1,16 @@
 {
   "id": "20261129-103458-0c26pg",
   "url": "https://vm.tiktok.com/ZN8HboBMN/",
-  "status": "pendiente",
+  "status": "hecho",
   "createdAt": "2026-11-29T09:35:01.310Z",
-  "updatedAt": "2026-11-29T09:35:01.310Z",
-  "attempts": 0,
+  "updatedAt": "2026-11-29T09:35:39.587Z",
+  "attempts": 1,
   "error": null,
-  "result": null
+  "result": {
+    "path": "Skills y Claude Code/2026-11-29 · Crea tus 3 primeras apps gratis con Claude en tu ordenador.md",
+    "url": "https://github.com/GUSL1GHT/AETERNA-TRANSCRIPTS/blob/main/Skills%20y%20Claude%20Code/2026-11-29%20%C2%B7%20Crea%20tus%203%20primeras%20apps%20gratis%20con%20Claude%20en%20tu%20ordenador.md",
+    "title": "Crea tus 3 primeras apps gratis con Claude en tu ordenador",
+    "topic": "Skills y Claude Code",
+    "review": false
+  }
 }
