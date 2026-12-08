@@ -1,10 +1,16 @@
 {
   "id": "20261208-164113-yz3f3w",
   "url": "https://vm.tiktok.com/ZN8QqbW7s/",
-  "status": "pendiente",
+  "status": "hecho",
   "createdAt": "2026-12-08T15:41:47.220Z",
-  "updatedAt": "2026-12-08T15:41:47.220Z",
-  "attempts": 0,
+  "updatedAt": "2026-12-08T15:42:45.048Z",
+  "attempts": 1,
   "error": null,
-  "result": null
+  "result": {
+    "path": "Skills y Claude Code/2026-12-08 · Obscura el navegador ultrarrápido para agentes de IA.md",
+    "url": "https://github.com/GUSL1GHT/AETERNA-TRANSCRIPTS/blob/main/Skills%20y%20Claude%20Code/2026-12-08%20%C2%B7%20Obscura%20el%20navegador%20ultrarr%C3%A1pido%20para%20agentes%20de%20IA.md",
+    "title": "Obscura el navegador ultrarrápido para agentes de IA",
+    "topic": "Skills y Claude Code",
+    "review": false
+  }
 }
