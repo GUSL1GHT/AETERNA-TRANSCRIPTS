@@ -1,10 +1,16 @@
 {
   "id": "20261210-011809-80zco6",
   "url": "https://vm.tiktok.com/ZN8CN9pcu/",
-  "status": "pendiente",
+  "status": "hecho",
   "createdAt": "2026-12-10T00:19:28.713Z",
-  "updatedAt": "2026-12-10T00:19:28.713Z",
-  "attempts": 0,
+  "updatedAt": "2026-12-10T00:20:06.646Z",
+  "attempts": 1,
   "error": null,
-  "result": null
+  "result": {
+    "path": "Skills y Claude Code/2026-12-10 · Mejora tus prompts con Claude Code y Prompt Master.md",
+    "url": "https://github.com/GUSL1GHT/AETERNA-TRANSCRIPTS/blob/main/Skills%20y%20Claude%20Code/2026-12-10%20%C2%B7%20Mejora%20tus%20prompts%20con%20Claude%20Code%20y%20Prompt%20Master.md",
+    "title": "Mejora tus prompts con Claude Code y Prompt Master",
+    "topic": "Skills y Claude Code",
+    "review": false
+  }
 }
