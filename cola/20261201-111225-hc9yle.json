@@ -1,10 +1,10 @@
 {
   "id": "20261201-111225-hc9yle",
   "url": "https://vm.tiktok.com/ZN89DeqKp/",
-  "status": "pendiente",
+  "status": "error",
   "createdAt": "2026-12-10T00:19:35.917Z",
-  "updatedAt": "2026-12-10T00:19:35.917Z",
-  "attempts": 0,
-  "error": null,
+  "updatedAt": "2026-12-10T00:21:14.217Z",
+  "attempts": 4,
+  "error": "La plataforma ha rechazado este enlace. Comprueba que la publicación sea pública e inténtalo de nuevo.",
   "result": null
 }
