@@ -1,10 +1,16 @@
 {
   "id": "20261215-000350-2pblgc",
   "url": "https://vm.tiktok.com/ZN8XxSdHJ/",
-  "status": "pendiente",
+  "status": "hecho",
   "createdAt": "2026-12-14T23:04:07.917Z",
-  "updatedAt": "2026-12-14T23:04:07.917Z",
-  "attempts": 0,
+  "updatedAt": "2026-12-14T23:04:31.523Z",
+  "attempts": 1,
   "error": null,
-  "result": null
+  "result": {
+    "path": "Skills y Claude Code/2026-12-15 · Las 5 mejores skills de GitHub para Claude Code.md",
+    "url": "https://github.com/GUSL1GHT/AETERNA-TRANSCRIPTS/blob/main/Skills%20y%20Claude%20Code/2026-12-15%20%C2%B7%20Las%205%20mejores%20skills%20de%20GitHub%20para%20Claude%20Code.md",
+    "title": "Las 5 mejores skills de GitHub para Claude Code",
+    "topic": "Skills y Claude Code",
+    "review": false
+  }
 }
