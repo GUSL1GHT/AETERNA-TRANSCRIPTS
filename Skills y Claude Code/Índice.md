@@ -2,10 +2,11 @@
 
 Skills (SKILL.md), plugins y kits que convierten a Claude Code, Codex o ChatGPT en un equipo de desarrollo: buscar e instalar skills, flujo de ingeniero senior, pruebas, seguridad, React, prompts de diseño profesional, crear tus propias skills (skill-creator, /watch), catálogos de skills anti-«slop», MCP de búsqueda y navegador (Perplexity, Firecrawl, Playwright), la auditoría de seguridad de Cloudflare y un curso de introducción a Claude Code.
 
-62 vídeos, del más reciente al más antiguo.
+63 vídeos, del más reciente al más antiguo.
 
 | Fecha | Vídeo | Plataforma |
 | --- | --- | --- |
+| 14/12/2026 | [Agency Agents 200 especialistas de IA gratis en Claude Code](2026-12-14%20%C2%B7%20Agency%20Agents%20200%20especialistas%20de%20IA%20gratis%20en%20Claude%20Code.md) | TikTok |
 | 14/12/2026 | [9 errores comunes al usar Claude que aumentan el coste y bajan el rendimiento](2026-12-14%20%C2%B7%209%20errores%20comunes%20al%20usar%20Claude%20que%20aumentan%20el%20coste%20y%20bajan%20el%20rendimiento.md) | TikTok |
 | 10/12/2026 | [Mejora tus prompts con Claude Code y Prompt Master](2026-12-10%20%C2%B7%20Mejora%20tus%20prompts%20con%20Claude%20Code%20y%20Prompt%20Master.md) | TikTok |
 | 08/12/2026 | [Obscura el navegador ultrarrápido para agentes de IA](2026-12-08%20%C2%B7%20Obscura%20el%20navegador%20ultrarr%C3%A1pido%20para%20agentes%20de%20IA.md) | TikTok |

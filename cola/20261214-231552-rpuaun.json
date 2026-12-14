@@ -1,10 +1,16 @@
 {
   "id": "20261214-231552-rpuaun",
   "url": "https://vm.tiktok.com/ZN8XxJ2Mr/",
-  "status": "pendiente",
+  "status": "hecho",
   "createdAt": "2026-12-14T22:16:10.073Z",
-  "updatedAt": "2026-12-14T22:16:10.073Z",
-  "attempts": 0,
+  "updatedAt": "2026-12-14T22:16:46.559Z",
+  "attempts": 1,
   "error": null,
-  "result": null
+  "result": {
+    "path": "Skills y Claude Code/2026-12-14 · Agency Agents 200 especialistas de IA gratis en Claude Code.md",
+    "url": "https://github.com/GUSL1GHT/AETERNA-TRANSCRIPTS/blob/main/Skills%20y%20Claude%20Code/2026-12-14%20%C2%B7%20Agency%20Agents%20200%20especialistas%20de%20IA%20gratis%20en%20Claude%20Code.md",
+    "title": "Agency Agents 200 especialistas de IA gratis en Claude Code",
+    "topic": "Skills y Claude Code",
+    "review": false
+  }
 }
