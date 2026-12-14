@@ -2,10 +2,11 @@
 
 Construir un asistente personal con IA: memoria, herramientas, rutinas, voz, servidor 24/7 y versiones concretas (Jarvis 3.1/4.0 con Gemini y Python, EVIE, Jarvis con Claude Code + Obsidian + ElevenLabs).
 
-13 vídeos, del más reciente al más antiguo.
+14 vídeos, del más reciente al más antiguo.
 
 | Fecha | Vídeo | Plataforma |
 | --- | --- | --- |
+| 15/12/2026 | [Claude Duet El asistente IA que te escribe a ti](2026-12-15%20%C2%B7%20Claude%20Duet%20El%20asistente%20IA%20que%20te%20escribe%20a%20ti.md) | TikTok |
 | 14/12/2026 | [OpenJarvis Tu asistente personal tipo Iron Man gratis](2026-12-14%20%C2%B7%20OpenJarvis%20Tu%20asistente%20personal%20tipo%20Iron%20Man%20gratis.md) | TikTok |
 | 28/11/2026 | [Instala Jarvis tu asistente de IA para controlar tu ordenador](2026-11-28%20%C2%B7%20Instala%20Jarvis%20tu%20asistente%20de%20IA%20para%20controlar%20tu%20ordenador.md) | YouTube |
 | 28/11/2026 | [Crea tu propio Jarvis personal con IA local y gratis](2026-11-28%20%C2%B7%20Crea%20tu%20propio%20Jarvis%20personal%20con%20IA%20local%20y%20gratis.md) | YouTube |

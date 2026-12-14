@@ -1,10 +1,16 @@
 {
   "id": "20261215-000437-85l49a",
   "url": "https://vm.tiktok.com/ZN8XxMeQQ/",
-  "status": "pendiente",
+  "status": "hecho",
   "createdAt": "2026-12-14T23:04:37.084Z",
-  "updatedAt": "2026-12-14T23:04:37.084Z",
-  "attempts": 0,
+  "updatedAt": "2026-12-14T23:05:32.234Z",
+  "attempts": 1,
   "error": null,
-  "result": null
+  "result": {
+    "path": "Asistentes tipo Jarvis/2026-12-15 · Claude Duet El asistente IA que te escribe a ti.md",
+    "url": "https://github.com/GUSL1GHT/AETERNA-TRANSCRIPTS/blob/main/Asistentes%20tipo%20Jarvis/2026-12-15%20%C2%B7%20Claude%20Duet%20El%20asistente%20IA%20que%20te%20escribe%20a%20ti.md",
+    "title": "Claude Duet El asistente IA que te escribe a ti",
+    "topic": "Asistentes tipo Jarvis",
+    "review": false
+  }
 }
