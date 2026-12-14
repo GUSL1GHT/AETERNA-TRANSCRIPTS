@@ -1,10 +1,16 @@
 {
   "id": "20261214-224426-fe8zyj",
   "url": "https://vm.tiktok.com/ZN8X9HSqR/",
-  "status": "pendiente",
+  "status": "hecho",
   "createdAt": "2026-12-14T21:44:27.375Z",
-  "updatedAt": "2026-12-14T21:44:27.375Z",
-  "attempts": 0,
+  "updatedAt": "2026-12-14T21:45:07.932Z",
+  "attempts": 1,
   "error": null,
-  "result": null
+  "result": {
+    "path": "Asistentes tipo Jarvis/2026-12-14 · OpenJarvis Tu asistente personal tipo Iron Man gratis.md",
+    "url": "https://github.com/GUSL1GHT/AETERNA-TRANSCRIPTS/blob/main/Asistentes%20tipo%20Jarvis/2026-12-14%20%C2%B7%20OpenJarvis%20Tu%20asistente%20personal%20tipo%20Iron%20Man%20gratis.md",
+    "title": "OpenJarvis Tu asistente personal tipo Iron Man gratis",
+    "topic": "Asistentes tipo Jarvis",
+    "review": false
+  }
 }
