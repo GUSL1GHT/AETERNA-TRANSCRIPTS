@@ -2,10 +2,11 @@
 
 Skills (SKILL.md), plugins y kits que convierten a Claude Code, Codex o ChatGPT en un equipo de desarrollo: buscar e instalar skills, flujo de ingeniero senior, pruebas, seguridad, React, prompts de diseño profesional, crear tus propias skills (skill-creator, /watch), catálogos de skills anti-«slop», MCP de búsqueda y navegador (Perplexity, Firecrawl, Playwright), la auditoría de seguridad de Cloudflare y un curso de introducción a Claude Code.
 
-64 vídeos, del más reciente al más antiguo.
+65 vídeos, del más reciente al más antiguo.
 
 | Fecha | Vídeo | Plataforma |
 | --- | --- | --- |
+| 15/12/2026 | [Organiza tu código con la skill Understand Anything para Claude](2026-12-15%20%C2%B7%20Organiza%20tu%20c%C3%B3digo%20con%20la%20skill%20Understand%20Anything%20para%20Claude.md) | TikTok |
 | 15/12/2026 | [Las 5 mejores skills de GitHub para Claude Code](2026-12-15%20%C2%B7%20Las%205%20mejores%20skills%20de%20GitHub%20para%20Claude%20Code.md) | TikTok |
 | 14/12/2026 | [Agency Agents 200 especialistas de IA gratis en Claude Code](2026-12-14%20%C2%B7%20Agency%20Agents%20200%20especialistas%20de%20IA%20gratis%20en%20Claude%20Code.md) | TikTok |
 | 14/12/2026 | [9 errores comunes al usar Claude que aumentan el coste y bajan el rendimiento](2026-12-14%20%C2%B7%209%20errores%20comunes%20al%20usar%20Claude%20que%20aumentan%20el%20coste%20y%20bajan%20el%20rendimiento.md) | TikTok |
