@@ -58,7 +58,7 @@ code{font:12px var(--f-mono)}
 <div class="wrap">
 <header>
   <h1>Qué herramienta encaja con cada proyecto</h1>
-  <p class="sub">122 fuentes de AETERNA cruzadas con tus 16 proyectos de <code>F:\Github</code>: apps Windows en C#, Python con modelos de probabilidad (ComboLab), asistentes de voz, PWAs en JavaScript y la ingeniería inversa de REA. Estrellas y licencias comprobadas en GitHub el 14/11, 25/11, 29/11 y 08/12; actualizado el 08/12. Pulsa una herramienta para ver el detalle.</p>
+  <p class="sub">129 fuentes de AETERNA cruzadas con tus 16 proyectos de <code>F:\Github</code>: apps Windows en C#, Python con modelos de probabilidad (ComboLab), asistentes de voz, PWAs en JavaScript y la ingeniería inversa de REA. Estrellas y licencias comprobadas en GitHub el 14/11, 25/11, 29/11, 08/12 y 15/12; actualizado el 15/12. Pulsa una herramienta para ver el detalle.</p>
   <div class="legend">
     <span class="pill p-ok">Instalar como skill</span>
     <span class="pill p-lib">Usar dentro de un proyecto</span>
@@ -195,6 +195,12 @@ code{font:12px var(--f-mono)}
       <div class="det"><span class="meta">browser-use/browser-use · 121 k★ · MIT</span><p>Solo si una tienda exige interacción compleja; empuja hacia su servicio de pago.</p></div></details>
     <details><summary><b>Obscura</b><span class="pill p-opt">Opcional</span><span class="one">No por ahora. Navegador sin ventana en Rust para agentes: mucha menos RAM, no sustituye al de Claude.</span></summary>
       <div class="det"><span class="meta">h4ckf0r0day/obscura · 39 k★ · Apache-2.0 · v0.2.8 · fuente 08/12</span><p>Medida independiente (jacar.es, 28/09): 132 MiB pico frente a 1038 de Chrome y 4 veces más páginas locales por segundo, pero más lento en las 5 webs reales probadas. Trae MCP (<code>obscura mcp --slim</code>) y sería un navegador extra, sin tus sesiones iniciadas. Código revisado: sin telemetría; solo sale a internet un buscador opcional (Keenable). Usar solo la versión normal, nunca la <code>-stealth</code> (antidetección). Cuenta nueva y anónima con 39 k★ en 8 meses (las estrellas no sirven aquí como garantía) y orientada al scraping con antidetección; versión 0.2: esperar. Solo tendría sentido para leer muchas páginas sin sesión (AURIN, ComboLab), y lo deciden sus chats.</p></div></details>
+    <details><summary><b>Agency Agents</b><span class="pill p-opt">Opcional, por piezas</span><span class="one">230+ perfiles de especialistas para Claude Code; no instalar en bloque.</span></summary>
+      <div class="det"><span class="meta">msitarzewski/agency-agents · 176 k★ · MIT · fuente 14/12</span><p>Cada perfil se carga en todas las sesiones: los 299 juntos gastarían contexto y duplicarían lector, verificador, auditor y los departamentos de «Monta X». Solo tendría sentido copiar a mano 2–3 perfiles revisados que falten (por ejemplo, un especialista de seguridad o de UX). Trae scripts de instalación: no ejecutarlos; copiar archivos.</p></div></details>
+    <details><summary><b>Claude Duet</b><span class="pill p-opt">No disponible aquí</span><span class="one">Asistente oficial de Anthropic que revisa correo y calendario cada pocas horas.</span></summary>
+      <div class="det"><span class="meta">Anthropic · incluido en Pro (gasta del plan) · fuente 15/12</span><p>Oficial y sin lista de espera desde el 10/12, pero no está disponible en el Espacio Económico Europeo (España incluida). Si llega, conectar solo lo imprescindible; Nora ya cubre parte de esto en local.</p></div></details>
+    <details><summary><b>Auditoría de prompts y del arnés</b><span class="pill p-opt">Recomendada</span><span class="one">Anthropic (08/12): quitar «revisores en cada paso», MAYÚSCULAS y subagentes obligatorios.</span></summary>
+      <div class="det"><span class="meta">claude.dev/blog/unhobbling-agent-harnesses · fuente 14/12</span><p><code>/doctor prompt-audit</code> revisa CLAUDE.md y skills; <code>/claude-api harness-audit</code>, el código de un agente. En su prueba (de juguete): revisor por paso +89 % de coste, delegación obligatoria +55 %, énfasis +11 %, sin ganar aciertos. Basta una comprobación final. Aplicable a tus reglas de tres agentes y a «Monta X».</p></div></details>
     <details><summary><b>SkillSpector</b><span class="pill p-opt">Opcional</span><span class="one">Analiza skills de terceros antes de instalarlas.</span></summary>
       <div class="det"><span class="meta">NVIDIA/SkillSpector · 25 k★ · Apache-2.0</span><p>Útil si vas a instalar muchas.</p></div></details>
   </div>
@@ -231,9 +237,10 @@ code{font:12px var(--f-mono)}
 <section>
   <h2>Descartadas y por qué</h2>
   <div class="list">
-    <details><summary><b>Ver las descartadas</b><span class="pill p-no">12 grupos</span><span class="one">MCP duplicados, proxies de terceros, mods que gastan uso…</span></summary>
+    <details><summary><b>Ver las descartadas</b><span class="pill p-no">13 grupos</span><span class="one">MCP duplicados, proxies de terceros, mods que gastan uso…</span></summary>
       <div class="det"><ul class="plain">
         <li><b>MCP de Playwright, Firecrawl y Perplexity:</b> el navegador integrado, Claude en Chrome y la búsqueda web ya lo cubren; cada MCP extra carga herramientas en todas las sesiones y dos piden clave de pago.</li>
+        <li><b>Prompt Master (14/12), OpenJarvis (14/12), «5 mejores skills» (15/12), Understand Anything (15/12):</b> el prompt de Prompt Master solo se da por privado y el mod <code>mejora-prompt</code> ya lo cubre; OpenJarvis, Superpowers, Matt Pocock, Karpathy, ECC y ponytail ya estaban evaluados (ponytail solo como skill, sin hooks).</li>
         <li><b>Strix:</b> lanza ataques reales en Docker; security-audit cubre lo mismo con menos riesgo.</li>
         <li><b>Free Claude Code, FreeLLMAPI, OmniRoute:</b> tu código y tus claves pasarían por terceros.</li>
         <li><b>Graphify, Memanto, claude-mem:</b> duplican Codebase Memory o tu memoria en archivos.</li>
