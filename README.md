@@ -1,6 +1,6 @@
 # AETERNA TRANSCRIPTS
 
-Biblioteca de vídeos transcritos con [AETERNA](https://gusl1ght.github.io/AETERNA-PRO/), organizada por temas: 129 vídeos.
+Biblioteca de vídeos transcritos con [AETERNA](https://gusl1ght.github.io/AETERNA-PRO/), organizada por temas: 130 vídeos.
 
 Cada tema es una carpeta. Dentro hay un **Índice** y un archivo por vídeo, con nombre «fecha · título». Cada archivo tiene:
 
@@ -21,7 +21,7 @@ Cada tema es una carpeta. Dentro hay un **Índice** y un archivo por vídeo, con
 | [Repositorios de GitHub](Repositorios%20de%20GitHub/%C3%8Dndice.md) | 7 | Recopilatorios de proyectos open source útiles: voz, documentos, trading, 3D, agentes, memoria, conversión de archivos, descargas y dominios gratis. |
 | [Ingeniería inversa](Ingenier%C3%ADa%20inversa/%C3%8Dndice.md) | 6 | REA, ClonaKit y GitReverse: agentes de IA que analizan aplicaciones existentes (incluidos binarios) para entenderlas y recrear funciones o versiones propias, o que deducen el prompt que generó un repositorio. |
 | [Vídeo y apps web](V%C3%ADdeo%20y%20apps%20web/%C3%8Dndice.md) | 3 | Generar y editar vídeo con código (Remotion, Hyperframes) y publicar apps web sencillas creadas con IA (AppDeploy). |
-| [Windows y seguridad](Windows%20y%20seguridad/%C3%8Dndice.md) | 6 | Optimizar Windows (inicio rápido, RAM, juegos, desinstalación completa, utilidades) y proteger la cuenta de Gmail. |
+| [Windows y seguridad](Windows%20y%20seguridad/%C3%8Dndice.md) | 7 | Optimizar Windows (inicio rápido, RAM, juegos, desinstalación completa, utilidades) y proteger la cuenta de Gmail. |
 
 ## Guías
 
